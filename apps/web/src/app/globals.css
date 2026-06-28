@@ -1,0 +1,334 @@
+/* LaunchLens dashboard — minimal dark theme. Kept small and legible for the demo. */
+
+:root {
+  --bg: #0b0f17;
+  --panel: #121826;
+  --panel-2: #0f1521;
+  --border: #232c3d;
+  --text: #e6edf3;
+  --muted: #93a1b5;
+  --accent: #6ea8fe;
+  --accent-dim: #2b3b5a;
+  --green: #3fb950;
+  --yellow: #d9a441;
+  --red: #f06a6a;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px 64px;
+}
+
+/* Header */
+.app-header {
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, #131a2a 0%, var(--bg) 100%);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+.logo-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #9ec5ff, var(--accent));
+  box-shadow: 0 0 12px var(--accent);
+  flex: 0 0 auto;
+}
+.app-title {
+  font-size: 18px;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.app-title-sep {
+  color: var(--muted);
+  font-weight: 500;
+}
+.app-subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+main.container {
+  padding-top: 24px;
+}
+
+/* Cards */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin: 0 0 18px;
+}
+.card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 14px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--muted);
+}
+.card-title .hint {
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Badges + pills */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--panel-2);
+  color: var(--text);
+}
+.badge-source {
+  border-color: var(--accent-dim);
+  background: rgba(110, 168, 254, 0.12);
+  color: #cde1ff;
+}
+.pill {
+  display: inline-block;
+  padding: 2px 9px;
+  margin: 0 6px 6px 0;
+  border-radius: 6px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  background: var(--panel-2);
+  color: var(--text);
+}
+.pill-accent {
+  border-color: var(--accent-dim);
+  background: rgba(110, 168, 254, 0.12);
+  color: #cde1ff;
+}
+
+/* Status colors */
+.status-green {
+  color: var(--green);
+}
+.status-yellow {
+  color: var(--yellow);
+}
+.status-red {
+  color: var(--red);
+}
+.dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.dot.green {
+  background: var(--green);
+}
+.dot.yellow {
+  background: var(--yellow);
+}
+.dot.red {
+  background: var(--red);
+}
+
+/* Key-value layout */
+.kv {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 6px 16px;
+  margin: 0;
+}
+.kv dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+.kv dd {
+  margin: 0;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+/* Callout (the load-bearing 3-not-5 change) */
+.callout {
+  border: 1px solid var(--accent-dim);
+  background: rgba(110, 168, 254, 0.08);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 0 0 14px;
+}
+.callout strong {
+  color: #cde1ff;
+}
+.strike {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+/* Step list */
+.step {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 0 0 10px;
+  background: var(--panel-2);
+}
+.step-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+.step-order {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: var(--accent-dim);
+  color: #cde1ff;
+  font-size: 12px;
+  font-weight: 700;
+  flex: 0 0 auto;
+}
+.step-action {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--accent);
+}
+
+/* Generic lists */
+.list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+.list li {
+  margin-bottom: 4px;
+}
+
+.mono {
+  font-family: var(--mono);
+  font-size: 12px;
+}
+.muted {
+  color: var(--muted);
+}
+.small {
+  font-size: 12px;
+}
+
+/* Code block / CLI commands */
+.cmd {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #0a0e16;
+  margin-bottom: 8px;
+}
+.cmd code {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: #9ec5ff;
+  white-space: nowrap;
+}
+.cmd .desc {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Empty / placeholder state */
+.empty {
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  color: var(--muted);
+  font-size: 13px;
+  background: var(--panel-2);
+}
+
+/* Table-ish override rows */
+.override {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: var(--panel-2);
+}
+.override .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.section-intro {
+  color: var(--muted);
+  font-size: 13px;
+  margin: -6px 0 14px;
+}
+
+/* Slack-style preview */
+.slack {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #0a0e16;
+  padding: 14px 16px;
+  font-size: 14px;
+}
+.slack .slack-line {
+  margin: 0 0 6px;
+}
+
+hr.div {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 14px 0;
+}
