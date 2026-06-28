@@ -1,0 +1,33 @@
+{
+  "name": "@launchlens/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "auth:setup": "tsx src/scripts/setupAuth.ts",
+    "auth:check": "tsx src/scripts/checkAuth.ts",
+    "test:seed-thread": "tsx src/scripts/runSeedThread.ts",
+    "test:shared-chat": "tsx src/scripts/runSharedChat.ts",
+    "test:golden-flow": "tsx src/scripts/runGoldenFlow.ts",
+    "test:computer-use": "tsx src/scripts/runComputerUseQa.ts",
+    "test:staging": "tsx src/scripts/runComputerUseQa.ts",
+    "test:fallback": "tsx src/scripts/runFallbackQa.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "@google/genai": "^1.0.0",
+    "@launchlens/shared": "workspace:*",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.28.1",
+    "playwright": "^1.47.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "tsx": "^4.19.1",
+    "typescript": "^5.5.4"
+  }
+}
