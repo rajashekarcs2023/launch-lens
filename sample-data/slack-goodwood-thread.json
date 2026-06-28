@@ -1,0 +1,127 @@
+{
+"source": "seeded_slack_thread",
+"channel_name": "goodwood-giveaway-agent",
+"thread_title": "Goodwood FOS Giveaway Agent Build",
+"messages": [
+{
+"user": "Anna / Kam",
+"timestamp": "04:58",
+"text": "Heyy guys! Making the groupchat to get started with the build of the Giveaway agent for Goodwood 🙂"
+},
+{
+"user": "Sana",
+"timestamp": "05:22",
+"text": "@Rajashekar please work on this today"
+},
+{
+"user": "Rajashekar",
+"timestamp": "05:26",
+"text": "Could you please send the details of the Giveaway agent? @Anna / Kam"
+},
+{
+"user": "Anna / Kam",
+"timestamp": "06:12",
+"text": "So basically we want to do a Giveaway Agent for the Goodwood FOS. The prize will be a holiday voucher, so the premise is for users to \"win your dream holiday\". HOW IT WORKS: Attendees will scan a QR code at our booth to launch a dedicated ASI:One agent. The agent gives them 5 car-related challenges to complete around the show, e.g. find a pre-1980 car, a V10, a Japanese sports car, a convertible, etc. They can use the agent for hints and to verify their finds by uploading photos. Once they've completed all 5 challenges, they return to our booth to claim a prize or be entered into the giveaway. It could also be fun to add a leaderboard for fastest completion times, but not sure how feasible this is. Link to the AI Scavenger Hunt + Giveaway outline: https://docs.google.com/document/d/1UaK1M-jsNK8lFlZwObWPXSXs6FkGW9lP14OPf1otI1I/edit?tab=t.0#heading=h.c280jec7o9ci. AGENT CREATION: How feasible this will be and how should this be approached from your perspective @Rajashekar?"
+},
+{
+"user": "talia.jacnuk",
+"timestamp": "09:06",
+"text": "@channel as requested by Sana I reached out to Devam to help build the agent. @devam.sheth can you provide us any details of the progress you have made?"
+},
+{
+"user": "devam.sheth",
+"timestamp": "09:08",
+"text": "I have the agent, tested locally, ready to be pushed to staging. I have PR raised, just need to merge everything. I have shared the code with @Rajashekar as well."
+},
+{
+"user": "devam.sheth",
+"timestamp": "09:09",
+"text": "Reference shared chat: https://asi1.ai/shared-chat/698d5075-62ac-4ad8-8429-38a90df564c0"
+},
+{
+"user": "devam.sheth",
+"timestamp": "09:10",
+"text": "I tested it using AI generated images for now, but once the flow looks good, I can add the AI image filter too."
+},
+{
+"user": "Rajashekar",
+"timestamp": "09:10",
+"text": "Will be testing and iterating for the best experience possible"
+},
+{
+"user": "Anna / Kam",
+"timestamp": "09:13",
+"text": "One quick change: let's do 3 challenges not 5 please. @talia.jacnuk had a good point that 3 will be a good number"
+},
+{
+"user": "talia.jacnuk",
+"timestamp": "09:14",
+"text": "@Anna / Kam agreed! Will be easier for people to finish"
+},
+{
+"user": "devam.sheth",
+"timestamp": "09:14",
+"text": "Ok"
+},
+{
+"user": "Rajashekar",
+"timestamp": "09:14",
+"text": "Should we decide on which 3 challenges?"
+},
+{
+"user": "Anna / Kam",
+"timestamp": "09:16",
+"text": "Let's do challenge 1, 3, 5 - what do you think @talia.jacnuk?"
+},
+{
+"user": "talia.jacnuk",
+"timestamp": "09:16",
+"text": "Perfect!"
+},
+{
+"user": "devam.sheth",
+"timestamp": "09:17",
+"text": "Ok"
+},
+{
+"user": "devam.sheth",
+"timestamp": "23:16",
+"text": "Hi @here, I wanted to ask for actual images for reference. Especially for Mission 1, as it would be distinct for the event and I might not get it on internet."
+},
+{
+"user": "devam.sheth",
+"timestamp": "00:03",
+"text": "By the time we are still tuning the agent, you can still try the actual flow in staging environment at staging.as1.ai. Start prompting with agent Handle \"@ai-photo-hunt\". Note: The response can be a bit slow for now in staging."
+},
+{
+"user": "Sana",
+"timestamp": "00:17",
+"text": "Looking good @devam.sheth"
+},
+{
+"user": "Rajashekar",
+"timestamp": "seed-note",
+"text": "Updated staging shared-chat reference for LaunchLens testing: https://staging.asi1.ai/shared-chat/b4dff857-87ea-4dd6-a82e-03fba8ee8a05. LaunchLens should open this shared chat first to understand how the flow looks, then test the real staging agent."
+}
+],
+"expected_extraction": {
+"project_name": "Goodwood Giveaway Agent",
+"event": "Goodwood Festival of Speed",
+"target_url": "https://staging.asi1.ai",
+"raw_staging_url_mentioned": "staging.as1.ai",
+"agent_handle": "@ai-photo-hunt",
+"shared_chat_reference_url": "https://staging.asi1.ai/shared-chat/b4dff857-87ea-4dd6-a82e-03fba8ee8a05",
+"older_shared_chat_reference_url": "https://asi1.ai/shared-chat/698d5075-62ac-4ad8-8429-38a90df564c0",
+"google_doc_reference_url": "https://docs.google.com/document/d/1UaK1M-jsNK8lFlZwObWPXSXs6FkGW9lP14OPf1otI1I/edit?tab=t.0#heading=h.c280jec7o9ci",
+"challenge_count": 3,
+"superseded_challenge_count": 5,
+"selected_challenges": ["1", "3", "5"],
+"prize_framing": "win your dream holiday",
+"photo_upload_required": true,
+"photo_verification_required": true,
+"hints_supported": true,
+"leaderboard": "optional",
+"known_issues": ["staging response can be slow"],
+"open_questions": ["holiday voucher amount", "actual reference images for Mission 1"]
+}
+}
