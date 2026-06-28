@@ -1,0 +1,21 @@
+{
+  "name": "launchlens",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.11.0",
+  "scripts": {
+    "dev": "pnpm --parallel -r run dev",
+    "dev:api": "pnpm --filter @launchlens/api run dev",
+    "dev:web": "pnpm --filter @launchlens/web run dev",
+    "build": "pnpm -r run build",
+    "typecheck": "pnpm -r run typecheck",
+    "auth:setup": "pnpm --filter @launchlens/api run auth:setup",
+    "auth:check": "pnpm --filter @launchlens/api run auth:check",
+    "test:seed-thread": "pnpm --filter @launchlens/api run test:seed-thread",
+    "test:shared-chat": "pnpm --filter @launchlens/api run test:shared-chat",
+    "test:golden-flow": "pnpm --filter @launchlens/api run test:golden-flow",
+    "test:computer-use": "pnpm --filter @launchlens/api run test:computer-use",
+    "test:staging": "pnpm --filter @launchlens/api run test:staging",
+    "test:fallback": "pnpm --filter @launchlens/api run test:fallback"
+  }
+}
