@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+*.log
+.env
+.env.local
+
+# Local persisted data and artifacts
+data/*
+!data/.gitkeep
+auth/*
+!auth/.gitkeep
+artifacts/screenshots/*
+!artifacts/screenshots/.gitkeep
