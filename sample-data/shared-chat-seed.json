@@ -1,0 +1,71 @@
+{
+  "source": "seed_shared_chat",
+  "url": "https://staging.asi1.ai/shared-chat/b4dff857-87ea-4dd6-a82e-03fba8ee8a05",
+  "title": "Goodwood Giveaway Agent — reference interaction",
+  "note": "Seed fallback used when the live shared-chat page cannot be opened. This reference reflects the agent's interaction pattern. It intentionally still shows the pre-change design (5 challenges, 'our booth') so LaunchLens can detect drift against the latest Slack requirements (3 challenges, 'Fetch.ai booth').",
+  "photo_upload_observed": true,
+  "completion_observed": true,
+  "completion_behavior": "Agent tells the user to return to the booth to claim their prize once all challenges are complete.",
+  "transcript": [
+    {
+      "role": "user",
+      "text": "@ai-photo-hunt",
+      "kind": "prompt"
+    },
+    {
+      "role": "agent",
+      "text": "Welcome to the Goodwood Festival of Speed Giveaway! 🏁 Complete the car scavenger hunt for your chance to win your dream holiday. Scan the QR at the booth, take on 5 car-related challenges around the show, and upload photos to verify your finds. Ready to start?",
+      "kind": "response"
+    },
+    {
+      "role": "user",
+      "text": "How does the Goodwood giveaway work?",
+      "kind": "prompt"
+    },
+    {
+      "role": "agent",
+      "text": "It's a photo scavenger hunt. I'll give you 5 car challenges. Go find each car at the show, snap a photo, and upload it here so I can verify your find. Stuck? Just ask me for a hint. Complete all the challenges and you'll be entered to win your dream holiday.",
+      "kind": "response"
+    },
+    {
+      "role": "user",
+      "text": "What are my missions?",
+      "kind": "prompt"
+    },
+    {
+      "role": "agent",
+      "text": "Here are your 5 missions: 1) Find a pre-1980 car. 2) Find a V10-engined car. 3) Find a Japanese sports car. 4) Find an electric hypercar. 5) Find a convertible. Photograph each one and upload it to verify.",
+      "kind": "response"
+    },
+    {
+      "role": "user",
+      "text": "Can you give me a hint for mission 1?",
+      "kind": "prompt"
+    },
+    {
+      "role": "agent",
+      "text": "Hint: pre-1980 classics are usually in the Cartier 'Style et Luxe' lawn and the paddock. Look for chrome bumpers and round headlights.",
+      "kind": "response"
+    },
+    {
+      "role": "user",
+      "text": "[uploads a photo of a pre-1980 car]",
+      "kind": "photo_upload"
+    },
+    {
+      "role": "agent",
+      "text": "Nice find! ✅ That's a verified pre-1980 car. Mission 1 complete — 4 to go.",
+      "kind": "response"
+    },
+    {
+      "role": "user",
+      "text": "What do I do after I complete the missions?",
+      "kind": "prompt"
+    },
+    {
+      "role": "agent",
+      "text": "Once you've completed all the challenges, head back to our booth to claim your prize and get entered into the giveaway. Good luck!",
+      "kind": "completion"
+    }
+  ]
+}
